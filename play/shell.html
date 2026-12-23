@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>最后一张票 · 海风音乐节</title>
+<link rel="icon" href="data:,">
+<!--css-->
+</head>
+<body data-phase="loading" data-engine="local">
+<div id="stage"></div><div id="shade"></div>
+<header>
+ <div class="brand"><i></i>最后一张票</div>
+ <div id="chapter">序章　·　海风音乐节</div>
+ <nav><button id="directory" hidden>实验台</button>
+  <button id="sound" aria-label="静音" title="声音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="wave" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+  <button id="help" aria-label="提示" title="提示" hidden>?</button>
+  <button id="restart" aria-label="从序章重来" title="从序章重来"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg></button>
+ </nav>
+</header>
+<main id="intro">
+ <div class="kicker">S E A　 L I V E　 /　 1 9 : 0 0</div>
+ <h1>最后一张票</h1>
+ <p>一把椅子，两张真票。<br><small>可倒带的并发实验　·　免登录</small></p>
+</main>
+<div id="actions">
+ <button class="hot" id="left" aria-label="小蓝的机械臂"></button>
+ <button class="hot" id="right" aria-label="阿橙的机械臂"></button>
+ <button class="hot" id="turn" aria-label="移动单人闸机"><span>单人闸机</span></button>
+ <button class="target" id="slot0">收回</button>
+ <button class="target" id="slot1">出票前</button>
+ <button class="target" id="slot2">查余票前</button>
+</div>
+<div id="props" hidden></div>
+<div id="slips" hidden><button id="readA">小蓝 · 凭条</button><button id="readB">阿橙 · 凭条</button></div>
+<div id="story" aria-live="polite"></div>
+<footer>
+ <div id="tip" aria-live="polite"></div>
+ <div id="doors"><button id="enter" class="cta" hidden>回到售票前　◀◀</button><button id="quick">快速体验</button><button id="challenge" hidden>选一场事故</button></div>
+ <div id="testActions"><button id="another" hidden>看另一次</button><button class="cta" id="dispatch" hidden>试跑 90 次　▶</button></div>
+ <button id="pair" hidden><span>小蓝　A07</span><span>阿橙　A07</span></button><button id="return" hidden>继续倒带　◀◀</button>
+ <button id="inspect" hidden>逐组验算</button>
+ <div id="track" hidden>
+  <button id="toggle" aria-label="暂停"></button>
+  <div id="rail"><div id="line"></div><div id="knob">◀◀</div>
+   <input type="range" min="0" max="1000" value="0" id="time" aria-label="回拨时间">
+  </div>
+  <output id="stamp"></output>
+  <button id="fast" hidden aria-label="切换两倍速" aria-pressed="false">1×</button>
+ </div>
+ <div id="end" hidden><button id="stub" hidden>我的票根</button><button id="fixed" hidden>挑战第 91 次</button><button id="deeper" hidden>换个顺序</button><button id="revisit" hidden>回看最慢一局</button><button id="explain">再看原理</button><button id="retry">再玩第一关</button><button id="next" class="cta">去检票　→</button><button id="again" hidden>从头体验</button><button id="gift" class="cta" hidden>收藏纪念票</button></div>
+</footer>
+<section id="reveal" hidden>
+ <div id="clipNumber"></div><h2 id="principle"></h2>
+ <div id="why" aria-live="polite"></div>
+ <button id="pauseClip">暂停</button><button id="skip">跳过　›</button>
+ <div id="clipProgress"></div>
+</section>
+<div id="cut"></div>
+<div id="loading">正在布置音乐节…</div>
+<!--js-->
+</body></html>

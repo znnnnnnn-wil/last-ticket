@@ -1,0 +1,9 @@
+{
+  "name": "last-ticket",
+  "private": true,
+  "version": "9.0.0",
+  "type": "module",
+  "scripts": { "build":"node play/build.cjs", "test":"node --test play/lab.test.js play/rules.test.js play/tide.test.js play/timing.test.js play/v9.test.js", "package":"node play/build.cjs && mvn -f server/pom.xml -Pplay package -Dgame.name=festival-v9", "start":"play\\start.cmd" },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild":"0.28.2", "playwright": "1.64.0" }
+}
